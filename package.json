@@ -35,7 +35,7 @@
     "test": "vitest run"
   },
   "devDependencies": {
-    "oxlint": "^1.98.0",
+    "oxlint": "^1.99.0",
     "prettier": "^3.10.3",
     "vitest": "^5.1.2"
   }
